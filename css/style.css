@@ -1,3 +1,21 @@
+#IdNombre{
+    background-color: greenyellow;
+}
+#IdApellido{
+    background-color: greenyellow;
+}
+#IdUsuario{
+    background-color: greenyellow;
+}
+#IdContrasenia {
+    background-color: greenyellow;
+}
+
+#IdTerm {
+    accent-color: red;
+  width: 20px;
+  height: 20px;
+}
 .btn-mod {
     --bs-btn-color: #fff;
     --bs-btn-bg: #ef1000;
