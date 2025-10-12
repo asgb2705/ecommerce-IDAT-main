@@ -19,6 +19,12 @@
   width: 20px;
   height: 20px;
 }
+.prod-items{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
 .btn-mod {
     --bs-btn-color: #fff;
     --bs-btn-bg: #ef1000;
